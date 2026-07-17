@@ -1,0 +1,15 @@
+branch,subgroup_key,subgroup_definition,sex,age_group_coarse,verification_status
+CDC suicide subgroup branch,age_only|All|15_24,age_only,All,15_24,verified
+CDC suicide subgroup branch,age_only|All|25_44,age_only,All,25_44,verified
+CDC suicide subgroup branch,age_only|All|45_64,age_only,All,45_64,verified
+CDC suicide subgroup branch,age_only|All|65_plus,age_only,All,65_plus,verified
+CDC suicide subgroup branch,sex_age_coarse|Female|15_24,sex_age_coarse,Female,15_24,verified
+CDC suicide subgroup branch,sex_age_coarse|Female|25_44,sex_age_coarse,Female,25_44,verified
+CDC suicide subgroup branch,sex_age_coarse|Female|45_64,sex_age_coarse,Female,45_64,verified
+CDC suicide subgroup branch,sex_age_coarse|Female|65_plus,sex_age_coarse,Female,65_plus,verified
+CDC suicide subgroup branch,sex_age_coarse|Male|15_24,sex_age_coarse,Male,15_24,verified
+CDC suicide subgroup branch,sex_age_coarse|Male|25_44,sex_age_coarse,Male,25_44,verified
+CDC suicide subgroup branch,sex_age_coarse|Male|45_64,sex_age_coarse,Male,45_64,verified
+CDC suicide subgroup branch,sex_age_coarse|Male|65_plus,sex_age_coarse,Male,65_plus,verified
+CDC suicide subgroup branch,sex_only|Female|All,sex_only,Female,All,verified
+CDC suicide subgroup branch,sex_only|Male|All,sex_only,Male,All,verified

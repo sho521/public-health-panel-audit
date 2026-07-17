@@ -98,3 +98,4 @@ This technical demonstration was assembled under project-owner direction with AI
 ## Release Status
 
 This repository is a technical research-workflow demonstration. It is not a peer-reviewed publication and does not reproduce causal estimates. The packaged files pass the documented script, notebook, test, path-safety, and fresh-copy checks. License status is stated separately in `LICENSE_STATUS.md`.
+
